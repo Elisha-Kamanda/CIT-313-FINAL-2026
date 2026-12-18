@@ -1,0 +1,15 @@
+.spotify-gradient {
+  background: linear-gradient(135deg, #1db954 0%, #116e32 55%, #121212 100%);
+}
+
+.youtube-gradient {
+  background: linear-gradient(135deg, #ff0000 0%, #8f0000 55%, #121212 100%);
+}
+
+.card-hover {
+  transition: transform 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+}

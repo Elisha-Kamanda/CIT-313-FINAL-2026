@@ -1,0 +1,27 @@
+.navbar-links {
+  display: flex;
+  flex-direction: row;
+  gap: 1.25rem;
+}
+
+.hamburger-btn {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  .hamburger-btn {
+    display: block;
+  }
+
+  .navbar-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 1rem;
+    gap: 0.5rem;
+  }
+
+  .navbar-links.isOpen {
+    display: flex;
+  }
+}
